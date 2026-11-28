@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#133829">
+  <title>Döküm Burger — Dijital Menü</title>
+  <meta name="description" content="Döküm Burger dijital QR menüsü. Smash burgerler, tavuk burgerler, ev yapımı soslar, gramaj bilgisi ve alerjen filtreleri.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:title" content="Döküm Burger — Dijital Menü">
+  <meta property="og:description" content="Yüksek ısı döküm ızgarada smash burgerler, gramaj rozetleri, menü eklenti seçenekleri ve alerjen filtreleri.">
+  <meta property="og:image" content="images/hero.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23133829'/%3E%3Cpath d='M16 5.5L18.4 13.6L26.5 16L18.4 18.4L16 26.5L13.6 18.4L5.5 16L13.6 13.6Z' fill='%23E4D9B5'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700&family=Bricolage+Grotesque:wght@800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="poster-page">
+    <a class="skip-link" href="#menu-list">Menüye geç</a>
+
+    <aside class="poster-side-rail" aria-hidden="true">
+      <span id="side-rail-text">Beşiktaş, İstanbul · 12:00 – 00:00 · @dokumburger</span>
+    </aside>
+
+    <div class="app-shell">
+      <header class="utility-bar">
+        <div class="utility-brand">
+          <span class="utility-mark" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 10c0-3.2 3.1-5.5 7-5.5s7 2.3 7 5.5H5z"></path>
+              <path d="M4 13.5h16"></path>
+              <path d="M5 17h14a1.5 1.5 0 0 1-1.5 2H6.5A1.5 1.5 0 0 1 5 17z"></path>
+            </svg>
+          </span>
+          <p id="brand-meta" class="utility-meta">Beşiktaş, İstanbul · 12:00 – 00:00</p>
+        </div>
+
+        <div class="utility-actions">
+          <button id="wifi-btn" class="tool-btn" type="button" aria-label="Wi-Fi şifresini kopyala">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12.55a11 11 0 0 1 14.08 0"></path>
+              <path d="M1.42 9a16 16 0 0 1 21.16 0"></path>
+              <path d="M8.53 16.11a6 6 0 0 1 6.95 0"></path>
+              <line x1="12" y1="20" x2="12.01" y2="20"></line>
+            </svg>
+            <span>Wi-Fi</span>
+          </button>
+
+          <button id="theme-btn" class="tool-btn" type="button" aria-label="Açık krem temaya geç" aria-pressed="true">
+            <svg id="theme-icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2"></path>
+              <path d="M12 20v2"></path>
+              <path d="m4.93 4.93 1.41 1.41"></path>
+              <path d="m17.66 17.66 1.41 1.41"></path>
+              <path d="M2 12h2"></path>
+              <path d="M20 12h2"></path>
+              <path d="m6.34 17.66-1.41 1.41"></path>
+              <path d="m19.07 4.93-1.41 1.41"></path>
+            </svg>
+            <svg id="theme-icon-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+            <span id="theme-label">Açık</span>
+          </button>
+        </div>
+      </header>
+
+      <section class="poster-header" aria-label="Restoran başlığı">
+        <span class="poster-watermark" aria-hidden="true">BURGER</span>
+        <div class="poster-title-stack">
+          <p id="brand-subtitle" class="poster-kicker">Smash &amp; Craft Burger</p>
+          <h1 id="brand-name" class="poster-title">DÖKÜM MENÜ</h1>
+          <p id="hero-caption" class="poster-sub">Yüksek ısı döküm ızgarada günlük çekim %100 dana smash köfteler ve ev yapımı brioche ekmek.</p>
+        </div>
+      </section>
+
+      <section id="featured-section" class="zigzag-showcase" aria-labelledby="featured-heading">
+        <h2 id="featured-heading" class="sr-only">Izgaradan Öne Çıkanlar</h2>
+        <div class="zigzag-stage">
+          <div class="zigzag-spine" aria-hidden="true"></div>
+          <div id="featured-track" class="zigzag-list"></div>
+        </div>
+      </section>
+
+      <div class="sticky-controls" id="sticky-controls">
+        <div class="search-box">
+          <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input id="search-input" class="search-input" type="search" placeholder="Burger, sos veya içerik ara..." autocomplete="off" aria-label="Menüde ara">
+          <button id="search-clear" class="search-clear" type="button" aria-label="Aramayı temizle" hidden>×</button>
+        </div>
+
+        <nav id="category-tabs" class="category-tabs" aria-label="Menü kategorileri"></nav>
+        <div id="filter-chips" class="filter-chips" role="group" aria-label="Özellik filtreleri"></div>
+      </div>
+
+      <main id="menu-list" class="menu-board" aria-live="polite"></main>
+
+      <div id="empty-state" class="empty-state" hidden>
+        <p class="empty-title">Aradığınız kriterlere uygun ürün bulunamadı.</p>
+        <p class="empty-desc">Farklı bir kelime deneyebilir veya aktif filtreleri sıfırlayabilirsiniz.</p>
+        <button id="reset-filters-btn" class="reset-btn" type="button">Filtreleri Temizle</button>
+      </div>
+
+      <section class="callout-band" aria-label="Izgaranın Seçimi">
+        <div class="callout-emblem" aria-hidden="true">
+          <svg width="76" height="60" viewBox="0 0 76 60" fill="none">
+            <rect x="6" y="34" width="44" height="10" rx="5" stroke="currentColor" stroke-width="2.4"/>
+            <path d="M50 39h19a3 3 0 0 1 0 6H50" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M12 30c1-7 7-12 16-12s15 5 16 12H12z" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/>
+            <path d="M10 34h36" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M21 11c0-3 2-5 2-7M28 11c0-3 2-5 2-7M35 11c0-3 2-5 2-7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </div>
+
+        <button id="kitchen-callout" class="kitchen-callout" type="button" aria-label="Double Truffle Smash detaylarını ve menü seçeneğini aç">
+          <span class="callout-overline">IZGARANIN SEÇİMİ · MENÜ EKLENTİSİ +95 ₺</span>
+          <span class="callout-row">
+            <span class="callout-title">Double Truffle Smash — 2×90 gr</span>
+            <span class="callout-meta">
+              <span class="stamp-pill">Çok Satan</span>
+              <span class="callout-price">365 ₺</span>
+            </span>
+          </span>
+          <span class="callout-note">Kestane mantarı, eski kaşar, İtalyan siyah trüflü mayonez ve çıtır arpacık soğan.</span>
+        </button>
+      </section>
+
+      <footer class="site-footer">
+        <p class="footer-note">Tüm burgerlerde pişirme tercihinizi veya alerjen hassasiyetinizi sipariş sırasında belirtebilirsiniz. Fiyatlara KDV dahildir.</p>
+        <p id="footer-info" class="footer-meta"></p>
+        <div class="polstar-badge" aria-label="Önizleme: Polstar Dijital">
+          <svg class="polstar-mark" width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M8 0.5L9.7 6.3L15.5 8L9.7 9.7L8 15.5L6.3 9.7L0.5 8L6.3 6.3Z" fill="currentColor"></path>
+          </svg>
+          <span>Önizleme: Polstar Dijital</span>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <div id="modal-backdrop" class="modal-backdrop" hidden></div>
+  <div id="item-modal" class="item-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="sheet-top">
+      <span class="sheet-handle" aria-hidden="true"></span>
+      <button id="modal-close" class="modal-close" type="button" aria-label="Detayı kapat">×</button>
+    </div>
+    <div id="modal-body" class="modal-body"></div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="menu-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

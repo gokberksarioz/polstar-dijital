@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#EAE2D3">
+  <title>Tane Kahve &amp; Fırın — Dijital Menü</title>
+  <meta name="description" content="Tane Kahve &amp; Ekşi Mayalı Fırın dijital QR menüsü. Vektör illüstrasyonlu kahve menüsü, filtreleme ve tek dokunuşla Wi-Fi.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:title" content="Tane Kahve &amp; Fırın — Dijital Menü">
+  <meta property="og:description" content="Günlük kavrulan tek kökenli çekirdekler, 72 saatlik ekşi mayalı fırın ürünleri ve tek dokunuşla Wi-Fi.">
+  <meta property="og:image" content="images/hero.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2311100F'/%3E%3Cpath d='M16 5.5L18.4 13.6L26.5 16L18.4 18.4L16 26.5L13.6 18.4L5.5 16L13.6 13.6Z' fill='%23EAE2D3'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Rubik:wght@700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <svg class="grain-defs" aria-hidden="true" width="0" height="0">
+    <filter id="paper-grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+  </svg>
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <div class="app-shell">
+    <a class="skip-link" href="#menu-list">Menüye geç</a>
+
+    <header class="top-bar">
+      <p id="brand-meta" class="brand-meta">Moda, Kadıköy · 08:00 – 23:00</p>
+      <div class="header-actions">
+        <button id="wifi-btn" class="ink-pill-btn" type="button" aria-label="Wi-Fi şifresini kopyala">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 12.55a11 11 0 0 1 14.08 0"></path>
+            <path d="M1.42 9a16 16 0 0 1 21.16 0"></path>
+            <path d="M8.53 16.11a6 6 0 0 1 6.95 0"></path>
+            <line x1="12" y1="20" x2="12.01" y2="20"></line>
+          </svg>
+          <span>Wi-Fi</span>
+        </button>
+        <button id="theme-btn" class="ink-pill-btn" type="button" aria-label="Koyu temaya geç" aria-pressed="false">
+          <svg id="theme-icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <svg id="theme-icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <span id="theme-label">Koyu</span>
+        </button>
+      </div>
+    </header>
+
+    <section class="poster-hero" aria-label="Tane Kahve Menü Başlığı">
+      <div class="poster-headline">
+        <h1 class="display-title">
+          <span id="brand-name">Tane</span>,<br>
+          her saat.
+        </h1>
+        <p id="brand-subtitle" class="brand-subtitle">Kahve &amp; Ekşi Mayalı Fırın</p>
+        <p id="hero-caption" class="hero-caption">Günlük kavrulan tek kökenli çekirdekler ve 72 saatlik ekşi mayalı fırın ürünleri.</p>
+      </div>
+
+      <div class="hero-art" aria-hidden="true">
+        <svg class="hero-cat-cup" viewBox="0 0 230 220" width="210" height="200" fill="none">
+          <!-- Handle pointing lower right -->
+          <g transform="rotate(34 156 154)">
+            <rect x="150" y="138" width="46" height="32" rx="14" fill="var(--cup)" stroke="var(--cup-edge)" stroke-width="1.5"/>
+            <rect x="163" y="148" width="18" height="12" rx="6" fill="var(--paper)" stroke="var(--cup-edge)" stroke-width="1.2"/>
+          </g>
+          <!-- Overhead Ceramic Mug Rim -->
+          <circle cx="106" cy="108" r="88" fill="var(--cup)" stroke="var(--cup-edge)" stroke-width="1.5"/>
+          <!-- Rich Dark Espresso Pool -->
+          <circle cx="106" cy="108" r="72" fill="var(--espresso)"/>
+          <!-- Organic Latte Foam Swirl across left & top-center -->
+          <path d="M52 58C76 34 118 32 146 54C160 66 155 82 135 80C115 78 106 86 116 98C124 108 106 114 96 104C85 93 90 124 108 134C116 138 110 152 94 152C62 152 38 126 38 96C38 80 43 66 52 58Z" fill="var(--foam)"/>
+          <circle cx="88" cy="116" r="11" fill="var(--foam)"/>
+          <!-- Tiny foam bubbles -->
+          <circle cx="128" cy="60" r="3" fill="var(--foam)"/>
+          <circle cx="64" cy="144" r="4" fill="var(--foam)"/>
+          <!-- Playful Café Cat peeking out in bottom-right of espresso -->
+          <g class="cat-peek">
+            <!-- Ears -->
+            <path d="M120 118L125 94L142 110Z" fill="var(--espresso)" stroke="var(--foam)" stroke-width="2.2" stroke-linejoin="round"/>
+            <path d="M150 112L166 98L168 124Z" fill="var(--espresso)" stroke="var(--foam)" stroke-width="2.2" stroke-linejoin="round"/>
+            <!-- Cat Head Silhouette -->
+            <path d="M113 148C112 126 125 110 144 110C162 110 172 124 170 146C167 166 146 177 124 174C116 172 113 160 113 148Z" fill="var(--espresso)"/>
+            <!-- Small curled paw left of face -->
+            <path d="M104 128C104 118 117 116 121 126C124 134 118 144 109 144C103 144 104 134 104 128Z" fill="var(--espresso)" stroke="var(--foam)" stroke-width="2.2"/>
+            <!-- Curious Round Eyes -->
+            <g class="cat-eyes">
+              <circle cx="135" cy="133" r="9.5" fill="var(--espresso)" stroke="var(--foam)" stroke-width="2.4"/>
+              <circle cx="156" cy="135" r="9" fill="var(--espresso)" stroke="var(--foam)" stroke-width="2.4"/>
+              <circle cx="136.5" cy="133.5" r="2.2" fill="var(--foam)"/>
+              <circle cx="157.5" cy="135.5" r="2.2" fill="var(--foam)"/>
+            </g>
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <div class="sticky-controls" id="sticky-controls">
+      <div class="search-box">
+        <svg class="search-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input id="search-input" class="search-input" type="search" placeholder="Kahve, kruvasan veya alerjen ara..." autocomplete="off" aria-label="Menüde ara">
+        <button id="search-clear" class="search-clear" type="button" aria-label="Aramayı temizle" hidden>×</button>
+      </div>
+
+      <nav id="category-tabs" class="category-tabs" aria-label="Menü kategorileri"></nav>
+      <div id="filter-chips" class="filter-chips" role="group" aria-label="Özellik filtreleri"></div>
+    </div>
+
+    <main id="menu-list" class="menu-board" aria-live="polite"></main>
+
+    <div id="empty-state" class="empty-state" hidden>
+      <p class="empty-title">Aradığınız kriterlere uygun ürün bulunamadı.</p>
+      <p class="empty-desc">Farklı bir kelime deneyebilir veya aktif filtreleri sıfırlayabilirsiniz.</p>
+      <button id="reset-filters-btn" class="reset-btn" type="button">Filtreleri Temizle</button>
+    </div>
+
+    <!-- Bottom Signature Vector Cat-in-Mug + Today's Pour Feature -->
+    <section class="daily-pour-strip" aria-label="Günün demleme önerisi">
+      <div class="mug-cat-wrap" aria-hidden="true">
+        <svg class="footer-cat-mug" viewBox="0 0 180 156" width="146" height="126" fill="none">
+          <!-- Raised Tail -->
+          <path d="M58 84C42 74 40 50 47 36" stroke="var(--ink)" stroke-width="8" stroke-linecap="round"/>
+          <!-- Ears -->
+          <path d="M88 30L92 8L108 24Z" fill="var(--ink)"/>
+          <path d="M126 24L138 7L142 32Z" fill="var(--ink)"/>
+          <path d="M93 26L95 14L103 23Z" fill="var(--muted)" opacity="0.5"/>
+          <path d="M128 24L135 13L138 28Z" fill="var(--muted)" opacity="0.5"/>
+          <!-- Cat Body & Head -->
+          <ellipse cx="115" cy="40" rx="28" ry="22" fill="var(--ink)"/>
+          <path d="M82 78C82 54 96 48 114 48C134 48 148 56 148 78H82Z" fill="var(--ink)"/>
+          <!-- Wide Expressive Eyes -->
+          <g class="cat-eyes">
+            <circle cx="104" cy="39" r="8.5" fill="var(--espresso)" stroke="var(--cup)" stroke-width="2.2"/>
+            <circle cx="127" cy="39" r="8.5" fill="var(--espresso)" stroke="var(--cup)" stroke-width="2.2"/>
+            <circle cx="105" cy="39" r="2" fill="var(--cup)"/>
+            <circle cx="128" cy="39" r="2" fill="var(--cup)"/>
+          </g>
+          <!-- Mug Handle -->
+          <path d="M48 92C20 92 18 130 50 132" stroke="var(--cup)" stroke-width="11" stroke-linecap="round"/>
+          <path d="M48 92C20 92 18 130 50 132" stroke="var(--cup-edge)" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+          <!-- White Ceramic Mug Body -->
+          <path d="M46 76H164L154 132C151 144 139 150 105 150C71 150 59 144 56 132L46 76Z" fill="var(--cup)" stroke="var(--cup-edge)" stroke-width="1.6" stroke-linejoin="round"/>
+          <!-- Coffee Rim inside Mug -->
+          <ellipse cx="105" cy="76" rx="57" ry="12" fill="var(--cup)" stroke="var(--cup-edge)" stroke-width="1.5"/>
+          <ellipse cx="105" cy="77" rx="50" ry="8.5" fill="var(--espresso)"/>
+          <!-- Tiny Paws resting over front rim -->
+          <ellipse cx="95" cy="83" rx="6.5" ry="9" fill="var(--ink)" stroke="var(--cup)" stroke-width="1.6"/>
+          <ellipse cx="123" cy="83" rx="6.5" ry="9" fill="var(--ink)" stroke="var(--cup)" stroke-width="1.6"/>
+        </svg>
+      </div>
+
+      <button id="daily-pour-btn" class="pour-box" type="button" aria-label="Günün demlemesi: V60 Etiyopya Guji detaylarını aç">
+        <div class="pour-copy">
+          <span class="pour-kicker">GÜNÜN DEMLEMESİ · TEK KÖKEN</span>
+          <strong class="pour-title">Etiyopya Guji — yıkanmış · yasemin &amp; şeftali</strong>
+          <span class="pour-sub">Sipariş üzerine 93°C Hario V60 el dökümü · detay için dokunun</span>
+        </div>
+        <div class="pour-right">
+          <span class="badge-solid">YENİ</span>
+          <span class="pour-price">175 ₺</span>
+        </div>
+      </button>
+    </section>
+
+    <footer class="site-footer">
+      <p class="footer-note">Tüm fiyatlara KDV dahildir. Alerjen hassasiyetinizi sipariş sırasında baristamıza iletebilirsiniz.</p>
+      <p id="footer-info" class="footer-meta">Moda, Kadıköy · 08:00 – 23:00 · @tanekahvefirin</p>
+      <div class="polstar-badge" aria-label="Önizleme: Polstar Dijital">
+        <svg class="polstar-mark" width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <path d="M8 0.5L9.7 6.3L15.5 8L9.7 9.7L8 15.5L6.3 9.7L0.5 8L6.3 6.3Z" fill="currentColor"></path>
+        </svg>
+        <span>Önizleme: Polstar Dijital</span>
+      </div>
+    </footer>
+  </div>
+
+  <div id="modal-backdrop" class="modal-backdrop" hidden></div>
+  <div id="item-modal" class="item-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="sheet-top">
+      <span class="sheet-handle" aria-hidden="true"></span>
+      <button id="modal-close" class="modal-close" type="button" aria-label="Detayı kapat">×</button>
+    </div>
+    <div id="modal-body" class="modal-body"></div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="menu-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
